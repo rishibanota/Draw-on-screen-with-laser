@@ -1,5 +1,7 @@
 # 🖊️ Draw On Screen With Laser 🎯
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 > **The Ultimate Floating Screen Annotation & Laser Pointer Tool for Android!**  
 > *Perfect for Students, Teachers, Presenters, Gamers, and Content Creators.*
 
